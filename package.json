@@ -1,0 +1,27 @@
+{
+  "name": "10m-theme",
+  "displayName": "10m Theme",
+  "description": "A minimal dark and light theme by Louis.",
+  "version": "0.1.0",
+  "publisher": "10m",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "10m Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/10m-dark.json"
+      },
+      {
+        "label": "10m Light",
+        "uiTheme": "vs",
+        "path": "./themes/10m-light.json"
+      }
+    ]
+  }
+}
